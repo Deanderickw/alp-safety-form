@@ -509,6 +509,7 @@ tr.new td:first-child::after{background:var(--surface-2)!important;color:var(--f
 .testbar .note,#resetBtn{display:none!important}
 .testbar .in{justify-content:flex-end!important}
 .testbar{display:none!important}
+.vbtn,.vdrop,a[href="#manager"]{display:none!important}
 .vbtn{border:0!important;background:none!important;color:var(--navy)!important;font-size:26px!important;line-height:1;cursor:pointer;display:grid;place-items:center;width:42px;height:42px;border-radius:50%!important}
 .vbtn:hover{background:var(--surface-2)!important}
 .vdrop{position:fixed;z-index:60;background:#fff;border:2px solid var(--navy);border-radius:12px;box-shadow:0 10px 30px rgba(20,26,42,.18);padding:6px;min-width:180px;display:grid;gap:2px}
@@ -974,6 +975,9 @@ route();
 })();
 </script>
 
+<script>
+(function(){function f(){if((location.hash||"").slice(1)==="manager"){history.replaceState(null,"","#field");window.dispatchEvent(new HashChangeEvent("hashchange"));}}f();window.addEventListener("hashchange",f);})();
+</script>
 <script>
 (function(){
   var drop=document.createElement("div");drop.className="vdrop";drop.hidden=true;drop.setAttribute("role","menu");
